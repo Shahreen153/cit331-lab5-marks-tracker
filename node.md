@@ -21,4 +21,10 @@ A function declaration is hoisted, so it can be called before it is written. A f
 
 read returns undefined because an arrow function has no this of its own. It should be written as a short method, read() { return this.label; }, so that this refers to the object.
 
+## Objects and JSON (Task 2)
 
+1. G2 used spread, which makes a real copy. G3 only made a second name for the same object, so changing it changed the original.
+2. F2 is undefined because an arrow function has no this of its own. Fix: write read() { return this.label; } as a short method.
+3. ?? is better than || when 0 or an empty string is a valid value, because ?? only replaces null and undefined.
+4. SyntaxError.
+5. localStorage can only keep text. JSON.stringify turns an object into text to save, and JSON.parse turns the text back into an object.
