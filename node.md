@@ -28,3 +28,7 @@ read returns undefined because an arrow function has no this of its own. It shou
 3. ?? is better than || when 0 or an empty string is a valid value, because ?? only replaces null and undefined.
 4. SyntaxError.
 5. localStorage can only keep text. JSON.stringify turns an object into text to save, and JSON.parse turns the text back into an object.
+
+## Sorting
+
+Without the copy, sort() rearranged the real records array, so changing the view changed the data. Sorting a copy [...records] keeps the original order safe.
