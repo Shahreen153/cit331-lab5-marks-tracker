@@ -10,3 +10,9 @@
 | Order of D1 to D5 | (your guess) | D1, D2, D3, D5, D4 |
 
 other() started at 1 because each call of makeCounter creates its own private count variable, so it is separate from the one used by nextId().
+
+## Hoisting
+
+Error message: Uncaught ReferenceError: Cannot access 'isPass' before initialization
+
+A function declaration is hoisted, so it can be called before it is written. A function stored in a const (like an arrow function) is not usable until the line that defines it has run.
