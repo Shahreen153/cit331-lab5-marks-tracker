@@ -2,9 +2,11 @@
 
 | Line | My prediction | Actual |
 |------|---------------|--------|
-| C1 | ... | ... |
-| C2 | ... | ... |
-| C3 | ... | ... |
-| C4 | ... | ... |
-| C5 | ... | ... |
-| Order of D1 to D5 | ... | ... |
+| C1 | (your guess) | 101 |
+| C2 | (your guess) | 102 |
+| C3 | (your guess) | 1 |
+| C4 | (your guess) | true |
+| C5 | (your guess) | false |
+| Order of D1 to D5 | (your guess) | D1, D2, D3, D5, D4 |
+
+other() started at 1 because each call of makeCounter creates its own private count variable, so it is separate from the one used by nextId().
