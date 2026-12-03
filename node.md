@@ -32,3 +32,7 @@ read returns undefined because an arrow function has no this of its own. It shou
 ## Sorting
 
 Without the copy, sort() rearranged the real records array, so changing the view changed the data. Sorting a copy [...records] keeps the original order safe.
+
+## Validation
+
+Without the ^ and $ anchors, the regular expression matches any text that merely contains a valid course code, so 123CIT331 was accepted. The anchors force the whole value to match the pattern.
