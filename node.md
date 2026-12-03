@@ -36,3 +36,9 @@ Without the copy, sort() rearranged the real records array, so changing the view
 ## Validation
 
 Without the ^ and $ anchors, the regular expression matches any text that merely contains a valid course code, so 123CIT331 was accepted. The anchors force the whole value to match the pattern.
+
+## Storage and security
+
+1. The hostile record did not appear because loadRecords checks every stored item with isValidRecord, and the bad course name failed the course rule.
+2. Two defences protected the page: validating data on load, and using textContent (not innerHTML) so text is never run as HTML.
+3. Client-side validation alone is never enough because users can edit localStorage, change the page in DevTools or send requests directly, so a server must validate again.
