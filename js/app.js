@@ -4,7 +4,8 @@ const emptyMessage = document.querySelector("#empty-message");
 const courseSelect = document.querySelector("#filter-course");
 const sortSelect = document.querySelector("#sort-by");
 
-let records = loadRecords() ?? [...sampleData];   // saved data, or a copy of the sampleconst view = { course: "all", sort: "newest" };
+let records = loadRecords() ?? [...sampleData];   // saved data, or a copy of the sample
+const view = { course: "all", sort: "newest" };
 
 // ---------- Filtering and sorting ----------
 const sorters = {
