@@ -1,6 +1,3 @@
-# cit331-lab5-marks-tracker
-Marks Tracker, CIT331 Lab 5
-
 # Marks Tracker
 
 A small JavaScript application that records assessment marks.
