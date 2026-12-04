@@ -7,7 +7,7 @@ function today() {
 
 const rules = {
   course: (v) =>
-    /^A-Z]{3,4}\d{3}$/.test(v.trim().toUpperCase())
+    /^[A-Z]{3,4}\d{3}$/.test(v.trim().toUpperCase())
       ? ""
       : "Use a course code like CIT331 (3 or 4 letters, then 3 digits).",
 
